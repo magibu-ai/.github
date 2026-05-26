@@ -12,7 +12,7 @@ Bizim için iddia şu: **slogan değil benchmark**. Bir modelin, tokenizer'ın v
 
 | Alan                      | Bağlantı                                                                                                             |
 | ------------------------- | -------------------------------------------------------------------------------------------------------------------- |
-| Web sitesi                | [magibu.web.app](https://magibu.web.app/)                                                                            |
+| Web sitesi                | [magibu-org.web.app](https://magibu-org.web.app/) ve [magibu.web.app](https://magibu.web.app/)                                                                            |
 | Embedding API             | [magibu.dev](https://magibu.dev/)                                                                                    |
 | Hugging Face              | [huggingface.co/magibu](https://huggingface.co/magibu)                                                               |
 | Magibu Q3 Chat            | [magibu-chat.web.app](https://magibu-chat.web.app/)                                                                  |
