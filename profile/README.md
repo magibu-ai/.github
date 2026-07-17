@@ -1,22 +1,26 @@
 # Magibu
 
-**Türkçe'den başlayarak az temsil edilen diller için ölçüm-öncelikli yapay zekâ altyapısı geliştiriyoruz.**
+**Kapalı Devre. Açık Ara.**
 
-Magibu, İstanbul merkezli bir araştırma grubu ve açık kaynak topluluğudur. Odağımız; benchmark, tokenizer, embedding, retrieval, fine-tuning ve kurumsal yapay zekâ sistemlerini aynı ölçüm kültürü içinde geliştirmek.
+Magibu, Türkçe'den başlayarak az temsil edilen diller için ölçüm-öncelikli yapay zekâ altyapısı geliştiren İstanbul merkezli bir teknoloji grubudur. Kendi geliştirdiğimiz foundation ve embedding modellerini; verinin kurumdan çıkmadığı, güvenli ve ölçülebilir sistemlere dönüştürüyoruz.
 
-Bizim için iddia şu: **slogan değil benchmark**. Bir modelin, tokenizer'ın veya retrieval sisteminin iyi olup olmadığını canlı demolarla, açık veri setleriyle ve tekrar üretilebilir değerlendirmelerle göstermek gerekir.
+Şirket, akademi ve açık kaynak topluluğu aynı kanıt kültüründe buluşur: **slogan değil benchmark**. Bir modelin, tokenizer'ın veya retrieval sisteminin iyi olup olmadığını canlı demolar, açık veri setleri ve yeniden üretilebilir değerlendirmelerle gösteririz.
 
-> Yapay Zekâ Herkes İçin, Her Dil İçin.
+> Maksimum anlam, minimum karbon, güvenlik duvarınızın arkasında.
 
 ## Canlı Bağlantılar
 
 | Alan                      | Bağlantı                                                                                                             |
 | ------------------------- | -------------------------------------------------------------------------------------------------------------------- |
-| Web sitesi                | [magibu-org.web.app](https://magibu-org.web.app/) ve [magibu.web.app](https://magibu.web.app/)                                                                            |
-| Embedding API             | [magibu.dev](https://magibu.dev/)                                                                                    |
+| Web sitesi                | [magibu.ai](https://magibu.ai/)                                                                                      |
+| Çözümler                  | [magibu.ai/solutions](https://magibu.ai/solutions)                                                                   |
+| Embedding API             | [dev.magibu.ai](https://dev.magibu.ai/)                                                                              |
+| Magibu Q3 Chat            | [chat.magibu.ai](https://chat.magibu.ai/)                                                                            |
+| Araştırma                 | [magibu.ai/research](https://magibu.ai/research)                                                                     |
+| Benchmarklar              | [magibu.ai/benchmarks](https://magibu.ai/benchmarks)                                                                 |
+| Magibu Akademi            | [magibu.ai/academy](https://magibu.ai/academy)                                                                       |
+| Açık kaynak topluluğu     | [magibu.ai/community](https://magibu.ai/community)                                                                   |
 | Hugging Face              | [huggingface.co/magibu](https://huggingface.co/magibu)                                                               |
-| Magibu Q3 Chat            | [magibu-chat.web.app](https://magibu-chat.web.app/)                                                                  |
-| TR-MMLU                   | [magibu.web.app/benchmarks](https://magibu.web.app/benchmarks)                                                       |
 | TR-MTEB Scoreboard        | [huggingface.co/spaces/magibu/mteb-turkish](https://huggingface.co/spaces/magibu/mteb-turkish)                       |
 | Turkish Tiktokenizer      | [huggingface.co/spaces/alibayram/turkish_tiktokenizer](https://huggingface.co/spaces/alibayram/turkish_tiktokenizer) |
 | embeddingmagibu-200m Demo | [huggingface.co/spaces/magibu/embeddingmagibu-200m](https://huggingface.co/spaces/magibu/embeddingmagibu-200m)       |
@@ -58,15 +62,15 @@ Bu yüzden orta vadeli araştırma çizgimiz şu başlıklara uzanıyor:
 
 İlk genişleme kümemizde Azerbaycan Türkçesi, Kazakça, Özbekçe, Kırgızca, Tatarca, Letonca, Litvanca, Estonca, Slovence, Slovakça, Hırvatça, Sırpça, Romence, İrlandaca, Galce ve Bretonca gibi diller yer alıyor.
 
-## Community ve Enterprise
+## Üç Kol, Tek Kanıt Kültürü
 
-Magibu iki ayaklı bir yapı olarak büyüyor.
+Magibu üç koldan büyür:
 
-**Magibu Community** açık bilim tarafıdır. Benchmarklar, veri setleri, tokenizer araştırmaları, model kartları, eğitim kodları ve topluluk katkıları burada büyür.
+- **Magibu Company**, ölçümle başlayan çalışmaları Embed API, Search Kit, Retrieval Audit ve Private AI ürünlerine dönüştürür.
+- **Magibu Academy**, LLM, embedding, RAG ve model değerlendirme bilgisini üretim odaklı eğitimlerle yayar.
+- **Magibu Community**, benchmarkları, veri setlerini, tokenizer araştırmalarını, model kartlarını ve açık kaynak katkılarını büyütür.
 
-**Magibu Enterprise** bu bilgiyi kurumlarda çalışan ürüne dönüştürür. Embedding API, Search Kit, Retrieval Audit ve Private AI kurulumları bu tarafta yer alır.
-
-İki tarafın ortak ilkesi aynı: önce ölç, sonra kur.
+Üç kolun ortak ilkesi aynıdır: **önce ölç, sonra kur**.
 
 ## Katkı Çağrısı
 
@@ -94,12 +98,12 @@ Magibu Retrieval Audit yaklaşımıyla:
 
 - temsilî doküman örnekleri seçilir,
 - gerçek kullanıcı soruları hazırlanır,
-- embedding, chunking, reranker ve vector DB seçenekleri karşılaştırılır,
+- embedding, chunking, reranker ve vektör veritabanı seçenekleri karşılaştırılır,
 - recall@k, precision@k, MRR, nDCG ve latency raporlanır,
 - pilot veya on-prem kurulum kararı veriye dayalı alınır.
 
-Araştırma, pilot ve açık kaynak iş birlikleri için [magibu.web.app](https://magibu.web.app/) ve [magibu.dev](https://magibu.dev/) üzerinden bize ulaşabilirsiniz.
+Araştırma, pilot, API erişimi ve açık kaynak iş birlikleri için [magibu.ai/contact](https://magibu.ai/contact) üzerinden bize ulaşabilirsiniz.
 
 ## Kısa İngilizce Özet
 
-Magibu builds evaluation-first AI infrastructure for Turkish and other underrepresented languages: benchmarks, tokenizers, embeddings, retrieval systems, fine-tuning datasets, and private AI deployments. We start with Turkish as our strongest proof field and expand the same benchmark-driven methodology to languages that remain underrepresented in mainstream AI systems.
+Magibu builds evaluation-first AI infrastructure for Turkish and other underrepresented languages: benchmarks, tokenizers, embeddings, retrieval systems, fine-tuning datasets, and private AI deployments. Company turns evidence into secure products, Academy turns knowledge into practice, and Community advances open measurement and open science. We start with Turkish as our strongest proof field and expand the same benchmark-driven methodology to languages that remain underrepresented in mainstream AI systems.
